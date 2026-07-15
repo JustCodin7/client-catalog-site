@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shümbäz Online Hardware - electric tools and car accessories in Cape Town." />
+    <title>Shümbäz Online | Tools & Car Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="effects.css" />
+    <style>.site-header{position:sticky;top:0;z-index:20}@media(max-width:850px){.site-header{height:auto;min-height:68px;flex-wrap:wrap;gap:.8rem;padding:1rem}.site-header nav{display:flex;order:3;width:100%;justify-content:space-between;gap:.5rem}.site-header nav a{font-size:.68rem}.header-action{margin-left:auto}}</style>
+  </head>
+  <body>
+    <a class="skip-link" href="#products">Skip to products</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Shümbäz Online home"><span class="brand-mark">S</span><span>SHÜMBÄZ <small>ONLINE</small></span></a>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="index.html#products">Catalogue</a><a href="contact.html">Contact</a></nav>
+      <a class="header-action" href="https://wa.me/27680777664?text=Hello%20Sh%C3%BCmb%C3%A4z%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp us <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">CAPE TOWN • OPEN 24/7</p>
+          <h1 id="hero-title">Gear up.<br /><em>Get it done.</em></h1>
+          <p class="hero-copy">Practical electric tools and car accessories, ready for your next project or journey.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#products">Browse products <span>↓</span></a><a class="button button-ghost" href="#how-to-order">How to order</a></div>
+        </div>
+        <div class="hero-visual" aria-hidden="true"><div class="hero-ring"></div><p>BUILT FOR<br />THE JOB</p><span>⚙</span></div>
+        <div class="hero-footer"><span>TOOLS</span><span class="slash">/</span><span>CAR ACCESSORIES</span><span class="slash">/</span><span>ONLINE ORDERS & COLLECTIONS</span></div>
+      </section>
+
+      <section class="products section" id="products" aria-labelledby="products-title">
+        <div class="section-heading"><div><p class="eyebrow">FEATURED STOCK</p><h2 id="products-title">Built to be <em>used.</em></h2></div><p>Tap a product to see specifications, what’s included, and simple guidance before you order.</p></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="why-us" id="why-us" aria-labelledby="why-title">
+        <div><p class="eyebrow">THE SHÜMBÄZ DIFFERENCE</p><h2 id="why-title">Straightforward<br /><em>shopping.</em></h2></div>
+        <div class="benefits"><article><strong>01</strong><h3>Clear product details</h3><p>Know what a product does and what to check before placing your order.</p></article><article><strong>02</strong><h3>Order in seconds</h3><p>Send your selected items directly to us on WhatsApp — no complicated checkout.</p></article><article><strong>03</strong><h3>Local, personal help</h3><p>Ask about stock, collection and compatibility before you buy.</p></article></div>
+      </section>
+
+      <section class="order section" id="how-to-order" aria-labelledby="order-title"><p class="eyebrow">QUICK & EASY</p><h2 id="order-title">How to <em>order.</em></h2><div class="steps"><div><span>1</span><p>Open a product and review the details.</p></div><div><span>2</span><p>Tap “Order on WhatsApp”.</p></div><div><span>3</span><p>Confirm stock, price and collection with us.</p></div></div></section>
+    </main>
+
+    <footer id="contact"><div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark">S</span><span>SHÜMBÄZ <small>ONLINE</small></span></a><p>Electric tools & car accessories.<br />Online orders and collections.</p></div><div><p class="footer-label">GET IN TOUCH</p><a href="https://wa.me/27680777664" target="_blank" rel="noopener">+27 68 077 7664</a><a href="mailto:bossotanyahzim@gmail.com">bossotanyahzim@gmail.com</a></div><div><p class="footer-label">FOLLOW</p><a href="https://www.instagram.com/bossotanyahzim/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/Moreshortentertainment.co" target="_blank" rel="noopener">Facebook ↗</a></div><p class="copyright">© 2026 Shümbäz Online<br />Cape Town, South Africa</p></footer>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="modal-title"><button class="close-dialog" aria-label="Close product details">×</button><div id="dialog-content"></div></dialog>
+    <script src="script.js"></script>
+    <script src="effects.js"></script>
+  </body>
+</html>
